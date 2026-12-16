@@ -39,13 +39,30 @@ const OFFER_CSS = `
     .ebook-hero-test .ebook-purchase-cta { min-width: min(360px, 100%); }
   }
   @media (max-width: 767px) {
-    .hero.ebook-hero-test { padding-top: 24px; }
+    .hero.ebook-hero-test { padding-top: clamp(22px, 4.5svh, 38px); }
     .ebook-hero-test .hero-text { display: flex; flex-direction: column; }
-    .ebook-hero-test .hero-badge { align-self: flex-start; margin-bottom: 12px; }
-    .ebook-hero-test .hero-headline { font-size: clamp(26px, 7.6vw, 34px); margin-bottom: 10px; }
-    .ebook-hero-test .hero-sub { line-height: 1.4; margin-bottom: 18px; }
-    .ebook-hero-test .ebook-purchase-cta { min-height: 50px; padding-inline: 14px; }
-    .ebook-hero-test .hero-bullets { order: 1; margin: 18px 0 0; }
+    .ebook-hero-test .hero-headline {
+      font-size: clamp(29px, 9.6vw, 46px);
+      line-height: 1.08;
+      margin-bottom: 16px;
+    }
+    .ebook-hero-test .hero-sub {
+      font-size: clamp(18px, 5.6vw, 24px);
+      line-height: 1.36;
+      margin-bottom: clamp(24px, 6svh, 54px);
+    }
+    .hero-test-price span { font-size: clamp(16px, 4.6vw, 20px); }
+    .hero-test-price strong { font-size: clamp(48px, 16vw, 72px); }
+    .hero-test-guarantee { font-size: clamp(16px, 4.6vw, 20px); }
+    .ebook-hero-test .ebook-purchase-cta { min-height: 52px; padding-inline: 14px; }
+    .ebook-hero-test .hero-bullets { order: 1; margin: 22px 0 0; padding: 12px; }
+    .ebook-hero-test .hero-bullet { font-size: 13px; line-height: 1.42; margin-bottom: 8px; }
+    .ebook-hero-test .hero-bullet:last-child { margin-bottom: 0; }
+    .ebook-hero-test .hero-badge {
+      order: 2;
+      align-self: flex-start;
+      margin: 24px 0 0;
+    }
   }
 
 .reveal{opacity:1;transform:none}
